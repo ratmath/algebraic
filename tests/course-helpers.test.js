@@ -36,11 +36,13 @@ describe("rounding algebraic numbers to k places", () => {
   });
   test("rational values: ties follow the mode exactly", () => {
     const half = AlgebraicReal.rational([5n, 2n]);
-    expect(half.toFixed(0)).toBe("2"); // half-even
-    expect(half.toFixed(0, "half-up")).toBe("3");
+    expect(half.toFixed(0)).toBe("3"); // half-up, Core's default
+    expect(half.toFixed(0, "half-even")).toBe("2");
+    expect(half.toFixed(0, "half-odd")).toBe("3");
     const neg = AlgebraicReal.rational([-1n, 8n]);
-    expect(neg.toFixed(2)).toBe("-0.12");
-    expect(neg.toFixed(2, "half-up")).toBe("-0.13");
+    expect(neg.toFixed(2)).toBe("-0.13");
+    expect(neg.toFixed(2, "half-even")).toBe("-0.12");
+    expect(neg.toFixed(2, "away-from-zero")).toBe("-0.13");
     expect(neg.toFixed(2, "floor")).toBe("-0.13");
     expect(AlgebraicReal.rational([1n, 3n]).toFixed(5)).toBe("0.33333");
     // a number that looks irrational but is the rational 3/2 after squaring back
