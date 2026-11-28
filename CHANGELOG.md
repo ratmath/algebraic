@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Requires Core 0.12: the `@ratmath/core` peer range is now `>=0.12.0` (Core 0.12 returns Integers from `floor`/`ceil`/`trunc`/`round` and rounds half up by default).
+- `roundTo` and `toFixed` follow Core: the default mode is now `"half-up"` (was `"half-even"`), and every name in Core's `ROUNDING_MODES` is accepted (`half-down`, `half-odd`, `half-ceil`, `half-floor`, `away-from-zero` are new).
 - `AlgebraicReal#toFixed(k, mode)` and `roundTo(k, mode)`: rounding to k
   decimal places with the Core rounding modes, refined until the rounding is
   decided, with ties of rational values decided exactly (Course Test roadmap,
