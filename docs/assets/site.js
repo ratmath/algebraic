@@ -2,9 +2,9 @@
 // theme switch, result rendering, expression demos (any element with
 // data-expr becomes one) and a small complex-plane plot.
 
-import * as A from "./algebraic.js?v=4213fe0658";
-import { run } from "./lang.js?v=4213fe0658";
-import { mountRunboxes } from "./runbox.js?v=4213fe0658";
+import * as A from "./algebraic.js?v=0de58e8a57";
+import { run } from "./lang.js?v=0de58e8a57";
+import { mountRunboxes } from "./runbox.js?v=0de58e8a57";
 
 export { A, run };
 
