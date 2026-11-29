@@ -2,9 +2,9 @@
 
 > Exact algebraic numbers (real and complex), exact trigonometry, polynomial factoring, Galois groups, continued fractions, number fields and finite fields for RatMath. Part of the RatMath Shelf; numbers come from @ratmath/core (a peer dependency). ESM: `import * as algebraic from "@ratmath/algebraic"`.
 
-Built from 0.1.0, commit b72940c plus uncommitted changes. `file:line` is relative to the package root (also node_modules/@ratmath/algebraic/); on GitHub: https://github.com/ratmath/algebraic/blob/b72940c/<file>#L<line>. Docs pages are under https://ratmath.com/algebraic/. Full types: index.d.ts.
+Built from 0.1.0, commit 6814c66. `file:line` is relative to the package root (also node_modules/@ratmath/algebraic/); on GitHub: https://github.com/ratmath/algebraic/blob/6814c66/<file>#L<line>. Docs pages are under https://ratmath.com/algebraic/. Full types: index.d.ts.
 
-Types: `type Pair = [bigint, bigint]`; `type RationalLike = Pair | Rational | Integer | bigint | number | string`; `type IntPoly = bigint[]`; `type PolyLike = RationalLike[]`; `type PairInterval = [Pair, Pair]`; `type RoundingMode = "half-even" | "half-up" | "toward-zero" | "floor" | "ceil"`; `type Algebraic = AlgebraicReal | ComplexAlgebraic`; `type AlgebraicLike = Algebraic | RationalLike`; `type FieldArg = NumberFieldElement | RationalLike`; `type Permutation = number[]`
+Types: `type Pair = [bigint, bigint]`; `type RationalLike = Pair | Rational | Integer | bigint | number | string`; `type IntPoly = bigint[]`; `type PolyLike = RationalLike[]`; `type PairInterval = [Pair, Pair]`; `type RoundingMode = "half-up" | "half-down" | "half-even" | "half-odd" | "half-ceil" | "half-floor" | "floor" | "ceil" | "toward-zero" | "away-from-zero"`; `type Algebraic = AlgebraicReal | ComplexAlgebraic`; `type AlgebraicLike = Algebraic | RationalLike`; `type FieldArg = NumberFieldElement | RationalLike`; `type Permutation = number[]`
 
 ## Docs
 
@@ -15,7 +15,7 @@ Types: `type Pair = [bigint, bigint]`; `type RationalLike = Pair | Rational | In
 
 name(params) → result — meaning · file:line · docs page
 
-- `AlgebraicReal class: rational, poly, lo, hi, refine, isRational, interval, toRational, toNumber, roundTo, toFixed` · src/poly.js:255
+- `AlgebraicReal class: rational, poly, lo, hi, refine, isRational, interval, toRational, toNumber, roundTo, toFixed` · src/poly.js:257
 - `isolate(p: IntPoly) → AlgebraicReal[]` — Isolate the real roots of a square-free polynomial, ascending. · src/poly.js:195
 - `countRealRoots(p: IntPoly) → number` — Count of distinct real roots of a square-free polynomial. · src/poly.js:189
 - `squareFree(p: IntPoly) → Array<{ factor: IntPoly; multiplicity: number }>` — Yun's square-free factorisation: [{ factor, multiplicity }], factors primitive, nonconstant. · src/poly.js:131
