@@ -1,6 +1,6 @@
 # @ratmath/algebraic 0.1.0: full documentation
 
-> Exact algebraic numbers (real and complex), exact trigonometry, polynomial factoring, Galois groups, continued fractions, number fields and finite fields for RatMath. From https://ratmath.com/algebraic/, commit 04a0898. Each page ends with a runnable example; in it, PRINT(...) prints.
+> Exact algebraic numbers (real and complex), exact trigonometry, polynomial factoring, Galois groups, continued fractions, number fields and finite fields for RatMath. From https://ratmath.com/algebraic/, commit 6814c66. Each page ends with a runnable example; in it, PRINT(...) prints.
 
 
 ---

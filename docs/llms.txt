@@ -2,7 +2,7 @@
 
 > Exact algebraic numbers (real and complex), exact trigonometry, polynomial factoring, Galois groups, continued fractions, number fields and finite fields for RatMath. Part of the RatMath Shelf; numbers come from @ratmath/core (a peer dependency). ESM: `import * as algebraic from "@ratmath/algebraic"`.
 
-Built from 0.1.0, commit 04a0898. `file:line` is relative to the package root (also node_modules/@ratmath/algebraic/); on GitHub: https://github.com/ratmath/algebraic/blob/04a0898/<file>#L<line>. Docs pages are under https://ratmath.com/algebraic/. Full types: index.d.ts.
+Built from 0.1.0, commit 6814c66. `file:line` is relative to the package root (also node_modules/@ratmath/algebraic/); on GitHub: https://github.com/ratmath/algebraic/blob/6814c66/<file>#L<line>. Docs pages are under https://ratmath.com/algebraic/. Full types: index.d.ts.
 
 Types: `type Pair = [bigint, bigint]`; `type RationalLike = Pair | Rational | Integer | bigint | number | string`; `type IntPoly = bigint[]`; `type PolyLike = RationalLike[]`; `type PairInterval = [Pair, Pair]`; `type RoundingMode = "half-up" | "half-down" | "half-even" | "half-odd" | "half-ceil" | "half-floor" | "floor" | "ceil" | "toward-zero" | "away-from-zero"`; `type Algebraic = AlgebraicReal | ComplexAlgebraic`; `type AlgebraicLike = Algebraic | RationalLike`; `type FieldArg = NumberFieldElement | RationalLike`; `type Permutation = number[]`
 

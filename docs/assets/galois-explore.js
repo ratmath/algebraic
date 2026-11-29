@@ -1,7 +1,7 @@
 // The Galois explorer: a polynomial's group acting on its roots, the subgroup
 // lattice with the fixed field of each subgroup, and factor patterns mod p.
 
-import { A, run, h, coords } from "./site.js?v=0de58e8a57";
+import { A, run, h, coords } from "./site.js?v=1d792dd5f2";
 
 const SVG = "http://www.w3.org/2000/svg";
 const s = (tag, attrs = {}, ...kids) => {
